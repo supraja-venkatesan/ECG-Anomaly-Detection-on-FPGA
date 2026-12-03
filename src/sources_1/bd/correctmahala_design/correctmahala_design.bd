@@ -1,0 +1,802 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x847D6685BF24280C",
+      "device": "xc7s50csga324-1",
+      "gen_directory": "../../../../FYP_3.gen/sources_1/bd/correctmahala_design",
+      "name": "correctmahala_design",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2025.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "floating_point_0": "",
+      "floating_point_2": "",
+      "floating_point_3": "",
+      "floating_point_4": "",
+      "floating_point_5": "",
+      "floating_point_6": "",
+      "floating_point_7": "",
+      "floating_point_9": "",
+      "floating_point_10": "",
+      "xlconstant_0": "",
+      "xlconstant_1": "",
+      "xlconstant_2": "",
+      "clk_wiz_0": "",
+      "floating_point_1": "",
+      "floating_point_12": "",
+      "axis_subset_converter_0": "",
+      "floating_point_8": "",
+      "xlconstant_3": ""
+    },
+    "ports": {
+      "RR_in": {
+        "direction": "I",
+        "left": "31",
+        "right": "0"
+      },
+      "mu_RR": {
+        "direction": "I",
+        "left": "31",
+        "right": "0"
+      },
+      "QRS_in": {
+        "direction": "I",
+        "left": "31",
+        "right": "0"
+      },
+      "mu_QRS": {
+        "direction": "I",
+        "left": "31",
+        "right": "0"
+      },
+      "start_valid": {
+        "direction": "I"
+      },
+      "clk_in1_0": {
+        "direction": "I"
+      },
+      "threshold": {
+        "direction": "I",
+        "left": "31",
+        "right": "0"
+      },
+      "is_anomaly": {
+        "direction": "O",
+        "left": "7",
+        "right": "0"
+      },
+      "anomaly": {
+        "direction": "O"
+      },
+      "D2_debug": {
+        "direction": "O",
+        "left": "31",
+        "right": "0"
+      }
+    },
+    "components": {
+      "floating_point_0": {
+        "vlnv": "xilinx.com:ip:floating_point:7.1",
+        "ip_revision": "20",
+        "xci_name": "correctmahala_design_floating_point_0_0",
+        "xci_path": "ip\\correctmahala_design_floating_point_0_0\\correctmahala_design_floating_point_0_0.xci",
+        "inst_hier_path": "floating_point_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "Add_Sub_Value": {
+            "value": "Subtract"
+          }
+        }
+      },
+      "floating_point_2": {
+        "vlnv": "xilinx.com:ip:floating_point:7.1",
+        "ip_revision": "20",
+        "xci_name": "correctmahala_design_floating_point_2_0",
+        "xci_path": "ip\\correctmahala_design_floating_point_2_0\\correctmahala_design_floating_point_2_0.xci",
+        "inst_hier_path": "floating_point_2",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "C_Latency": {
+            "value": "9"
+          },
+          "C_Mult_Usage": {
+            "value": "Full_Usage"
+          },
+          "C_Rate": {
+            "value": "1"
+          },
+          "C_Result_Exponent_Width": {
+            "value": "8"
+          },
+          "C_Result_Fraction_Width": {
+            "value": "24"
+          },
+          "Operation_Type": {
+            "value": "Multiply"
+          },
+          "Result_Precision_Type": {
+            "value": "Single"
+          }
+        }
+      },
+      "floating_point_3": {
+        "vlnv": "xilinx.com:ip:floating_point:7.1",
+        "ip_revision": "20",
+        "xci_name": "correctmahala_design_floating_point_3_0",
+        "xci_path": "ip\\correctmahala_design_floating_point_3_0\\correctmahala_design_floating_point_3_0.xci",
+        "inst_hier_path": "floating_point_3",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "C_Latency": {
+            "value": "9"
+          },
+          "C_Mult_Usage": {
+            "value": "Full_Usage"
+          },
+          "C_Rate": {
+            "value": "1"
+          },
+          "C_Result_Exponent_Width": {
+            "value": "8"
+          },
+          "C_Result_Fraction_Width": {
+            "value": "24"
+          },
+          "Operation_Type": {
+            "value": "Multiply"
+          },
+          "Result_Precision_Type": {
+            "value": "Single"
+          }
+        }
+      },
+      "floating_point_4": {
+        "vlnv": "xilinx.com:ip:floating_point:7.1",
+        "ip_revision": "20",
+        "xci_name": "correctmahala_design_floating_point_4_0",
+        "xci_path": "ip\\correctmahala_design_floating_point_4_0\\correctmahala_design_floating_point_4_0.xci",
+        "inst_hier_path": "floating_point_4",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "C_Latency": {
+            "value": "9"
+          },
+          "C_Mult_Usage": {
+            "value": "Full_Usage"
+          },
+          "C_Rate": {
+            "value": "1"
+          },
+          "C_Result_Exponent_Width": {
+            "value": "8"
+          },
+          "C_Result_Fraction_Width": {
+            "value": "24"
+          },
+          "Operation_Type": {
+            "value": "Multiply"
+          },
+          "Result_Precision_Type": {
+            "value": "Single"
+          }
+        }
+      },
+      "floating_point_5": {
+        "vlnv": "xilinx.com:ip:floating_point:7.1",
+        "ip_revision": "20",
+        "xci_name": "correctmahala_design_floating_point_5_0",
+        "xci_path": "ip\\correctmahala_design_floating_point_5_0\\correctmahala_design_floating_point_5_0.xci",
+        "inst_hier_path": "floating_point_5",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "C_Latency": {
+            "value": "9"
+          },
+          "C_Mult_Usage": {
+            "value": "Full_Usage"
+          },
+          "C_Rate": {
+            "value": "1"
+          },
+          "C_Result_Exponent_Width": {
+            "value": "8"
+          },
+          "C_Result_Fraction_Width": {
+            "value": "24"
+          },
+          "Operation_Type": {
+            "value": "Multiply"
+          },
+          "Result_Precision_Type": {
+            "value": "Single"
+          }
+        }
+      },
+      "floating_point_6": {
+        "vlnv": "xilinx.com:ip:floating_point:7.1",
+        "ip_revision": "20",
+        "xci_name": "correctmahala_design_floating_point_6_0",
+        "xci_path": "ip\\correctmahala_design_floating_point_6_0\\correctmahala_design_floating_point_6_0.xci",
+        "inst_hier_path": "floating_point_6",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "C_Latency": {
+            "value": "9"
+          },
+          "C_Mult_Usage": {
+            "value": "Full_Usage"
+          },
+          "C_Rate": {
+            "value": "1"
+          },
+          "C_Result_Exponent_Width": {
+            "value": "8"
+          },
+          "C_Result_Fraction_Width": {
+            "value": "24"
+          },
+          "Operation_Type": {
+            "value": "Multiply"
+          },
+          "Result_Precision_Type": {
+            "value": "Single"
+          }
+        }
+      },
+      "floating_point_7": {
+        "vlnv": "xilinx.com:ip:floating_point:7.1",
+        "ip_revision": "20",
+        "xci_name": "correctmahala_design_floating_point_7_0",
+        "xci_path": "ip\\correctmahala_design_floating_point_7_0\\correctmahala_design_floating_point_7_0.xci",
+        "inst_hier_path": "floating_point_7",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "C_Latency": {
+            "value": "9"
+          },
+          "C_Mult_Usage": {
+            "value": "Full_Usage"
+          },
+          "C_Rate": {
+            "value": "1"
+          },
+          "C_Result_Exponent_Width": {
+            "value": "8"
+          },
+          "C_Result_Fraction_Width": {
+            "value": "24"
+          },
+          "Operation_Type": {
+            "value": "Multiply"
+          },
+          "Result_Precision_Type": {
+            "value": "Single"
+          }
+        }
+      },
+      "floating_point_9": {
+        "vlnv": "xilinx.com:ip:floating_point:7.1",
+        "ip_revision": "20",
+        "xci_name": "correctmahala_design_floating_point_9_0",
+        "xci_path": "ip\\correctmahala_design_floating_point_9_0\\correctmahala_design_floating_point_9_0.xci",
+        "inst_hier_path": "floating_point_9",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "Add_Sub_Value": {
+            "value": "Add"
+          },
+          "C_Latency": {
+            "value": "12"
+          },
+          "C_Mult_Usage": {
+            "value": "Full_Usage"
+          },
+          "C_Rate": {
+            "value": "1"
+          },
+          "C_Result_Exponent_Width": {
+            "value": "8"
+          },
+          "C_Result_Fraction_Width": {
+            "value": "24"
+          },
+          "Operation_Type": {
+            "value": "Add_Subtract"
+          },
+          "Result_Precision_Type": {
+            "value": "Single"
+          }
+        }
+      },
+      "floating_point_10": {
+        "vlnv": "xilinx.com:ip:floating_point:7.1",
+        "ip_revision": "20",
+        "xci_name": "correctmahala_design_floating_point_10_0",
+        "xci_path": "ip\\correctmahala_design_floating_point_10_0\\correctmahala_design_floating_point_10_0.xci",
+        "inst_hier_path": "floating_point_10",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "Add_Sub_Value": {
+            "value": "Add"
+          }
+        }
+      },
+      "xlconstant_0": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "10",
+        "xci_name": "correctmahala_design_xlconstant_0_0",
+        "xci_path": "ip\\correctmahala_design_xlconstant_0_0\\correctmahala_design_xlconstant_0_0.xci",
+        "inst_hier_path": "xlconstant_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0x37B95945"
+          },
+          "CONST_WIDTH": {
+            "value": "32"
+          }
+        }
+      },
+      "xlconstant_1": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "10",
+        "xci_name": "correctmahala_design_xlconstant_1_0",
+        "xci_path": "ip\\correctmahala_design_xlconstant_1_0\\correctmahala_design_xlconstant_1_0.xci",
+        "inst_hier_path": "xlconstant_1",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0x3AA1C1A5"
+          },
+          "CONST_WIDTH": {
+            "value": "32"
+          }
+        }
+      },
+      "xlconstant_2": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "10",
+        "xci_name": "correctmahala_design_xlconstant_2_0",
+        "xci_path": "ip\\correctmahala_design_xlconstant_2_0\\correctmahala_design_xlconstant_2_0.xci",
+        "inst_hier_path": "xlconstant_2",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0xB82E939A"
+          },
+          "CONST_WIDTH": {
+            "value": "32"
+          }
+        }
+      },
+      "clk_wiz_0": {
+        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+        "ip_revision": "16",
+        "xci_name": "correctmahala_design_clk_wiz_0_0",
+        "xci_path": "ip\\correctmahala_design_clk_wiz_0_0\\correctmahala_design_clk_wiz_0_0.xci",
+        "inst_hier_path": "clk_wiz_0",
+        "has_run_ip_tcl": "true"
+      },
+      "floating_point_1": {
+        "vlnv": "xilinx.com:ip:floating_point:7.1",
+        "ip_revision": "20",
+        "xci_name": "correctmahala_design_floating_point_1_0",
+        "xci_path": "ip\\correctmahala_design_floating_point_1_0\\correctmahala_design_floating_point_1_0.xci",
+        "inst_hier_path": "floating_point_1",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "Add_Sub_Value": {
+            "value": "Subtract"
+          }
+        }
+      },
+      "floating_point_12": {
+        "vlnv": "xilinx.com:ip:floating_point:7.1",
+        "ip_revision": "20",
+        "xci_name": "correctmahala_design_floating_point_12_0",
+        "xci_path": "ip\\correctmahala_design_floating_point_12_0\\correctmahala_design_floating_point_12_0.xci",
+        "inst_hier_path": "floating_point_12",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "C_Compare_Operation": {
+            "value": "Greater_Than_Or_Equal"
+          },
+          "C_Latency": {
+            "value": "3"
+          },
+          "C_Mult_Usage": {
+            "value": "No_Usage"
+          },
+          "C_Rate": {
+            "value": "1"
+          },
+          "C_Result_Exponent_Width": {
+            "value": "1"
+          },
+          "C_Result_Fraction_Width": {
+            "value": "0"
+          },
+          "Operation_Type": {
+            "value": "Compare"
+          },
+          "Result_Precision_Type": {
+            "value": "Custom"
+          }
+        }
+      },
+      "axis_subset_converter_0": {
+        "vlnv": "xilinx.com:ip:axis_subset_converter:1.1",
+        "ip_revision": "35",
+        "xci_name": "correctmahala_design_axis_subset_converter_0_0",
+        "xci_path": "ip\\correctmahala_design_axis_subset_converter_0_0\\correctmahala_design_axis_subset_converter_0_0.xci",
+        "inst_hier_path": "axis_subset_converter_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "M_HAS_TKEEP": {
+            "value": "0"
+          },
+          "M_HAS_TLAST": {
+            "value": "0"
+          },
+          "M_HAS_TREADY": {
+            "value": "1"
+          },
+          "M_HAS_TSTRB": {
+            "value": "0"
+          },
+          "M_TDATA_NUM_BYTES": {
+            "value": "4"
+          },
+          "M_TDEST_WIDTH": {
+            "value": "0"
+          },
+          "M_TID_WIDTH": {
+            "value": "0"
+          },
+          "M_TUSER_WIDTH": {
+            "value": "0"
+          },
+          "S_HAS_TKEEP": {
+            "value": "0"
+          },
+          "S_HAS_TLAST": {
+            "value": "0"
+          },
+          "S_HAS_TREADY": {
+            "value": "1"
+          },
+          "S_HAS_TSTRB": {
+            "value": "0"
+          },
+          "S_TDATA_NUM_BYTES": {
+            "value": "4"
+          },
+          "S_TDEST_WIDTH": {
+            "value": "0"
+          },
+          "S_TID_WIDTH": {
+            "value": "0"
+          },
+          "S_TUSER_WIDTH": {
+            "value": "0"
+          },
+          "TDATA_REMAP": {
+            "value": "tdata[31:0]"
+          }
+        },
+        "interface_ports": {
+          "S_AXIS": {
+            "bd_attributes": {
+              "BRIDGES": {
+                "value": "M_AXIS",
+                "value_src": "auto"
+              },
+              "TYPE": {
+                "value": "interior",
+                "value_src": "default"
+              }
+            },
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "mode": "Slave",
+            "bridges": [
+              "M_AXIS"
+            ]
+          },
+          "M_AXIS": {
+            "bd_attributes": {
+              "TYPE": {
+                "value": "interior",
+                "value_src": "default"
+              }
+            }
+          }
+        }
+      },
+      "floating_point_8": {
+        "vlnv": "xilinx.com:ip:floating_point:7.1",
+        "ip_revision": "20",
+        "xci_name": "correctmahala_design_floating_point_8_1",
+        "xci_path": "ip\\correctmahala_design_floating_point_8_1\\correctmahala_design_floating_point_8_1.xci",
+        "inst_hier_path": "floating_point_8",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "C_Compare_Operation": {
+            "value": "Greater_Than_Or_Equal"
+          },
+          "C_Latency": {
+            "value": "3"
+          },
+          "C_Mult_Usage": {
+            "value": "No_Usage"
+          },
+          "C_Rate": {
+            "value": "1"
+          },
+          "C_Result_Exponent_Width": {
+            "value": "1"
+          },
+          "C_Result_Fraction_Width": {
+            "value": "0"
+          },
+          "Operation_Type": {
+            "value": "Compare"
+          },
+          "Result_Precision_Type": {
+            "value": "Custom"
+          }
+        }
+      },
+      "xlconstant_3": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "10",
+        "xci_name": "correctmahala_design_xlconstant_3_0",
+        "xci_path": "ip\\correctmahala_design_xlconstant_3_0\\correctmahala_design_xlconstant_3_0.xci",
+        "inst_hier_path": "xlconstant_3",
+        "has_run_ip_tcl": "true"
+      }
+    },
+    "nets": {
+      "QRS_in_1": {
+        "ports": [
+          "QRS_in",
+          "floating_point_1/s_axis_a_tdata"
+        ]
+      },
+      "RR_in_1": {
+        "ports": [
+          "RR_in",
+          "floating_point_0/s_axis_a_tdata"
+        ]
+      },
+      "axis_subset_converter_0_m_axis_tdata": {
+        "ports": [
+          "axis_subset_converter_0/m_axis_tdata",
+          "D2_debug"
+        ]
+      },
+      "clk_in1_0_1": {
+        "ports": [
+          "clk_in1_0",
+          "clk_wiz_0/clk_in1"
+        ]
+      },
+      "clk_wiz_0_clk_out1": {
+        "ports": [
+          "clk_wiz_0/clk_out1",
+          "axis_subset_converter_0/aclk",
+          "floating_point_0/aclk",
+          "floating_point_10/aclk",
+          "floating_point_12/aclk",
+          "floating_point_1/aclk",
+          "floating_point_2/aclk",
+          "floating_point_3/aclk",
+          "floating_point_4/aclk",
+          "floating_point_5/aclk",
+          "floating_point_6/aclk",
+          "floating_point_7/aclk",
+          "floating_point_8/aclk",
+          "floating_point_9/aclk"
+        ]
+      },
+      "floating_point_0_m_axis_result_tdata": {
+        "ports": [
+          "floating_point_0/m_axis_result_tdata",
+          "floating_point_2/s_axis_a_tdata",
+          "floating_point_2/s_axis_b_tdata",
+          "floating_point_3/s_axis_a_tdata"
+        ]
+      },
+      "floating_point_0_m_axis_result_tvalid": {
+        "ports": [
+          "floating_point_0/m_axis_result_tvalid",
+          "floating_point_2/s_axis_a_tvalid",
+          "floating_point_2/s_axis_b_tvalid",
+          "floating_point_3/s_axis_a_tvalid"
+        ]
+      },
+      "floating_point_10_m_axis_result_tdata": {
+        "ports": [
+          "floating_point_10/m_axis_result_tdata",
+          "axis_subset_converter_0/s_axis_tdata",
+          "floating_point_8/s_axis_a_tdata"
+        ]
+      },
+      "floating_point_10_m_axis_result_tvalid": {
+        "ports": [
+          "floating_point_10/m_axis_result_tvalid",
+          "axis_subset_converter_0/s_axis_tvalid",
+          "floating_point_8/s_axis_a_tvalid",
+          "floating_point_8/s_axis_b_tvalid"
+        ]
+      },
+      "floating_point_1_m_axis_result_tdata": {
+        "ports": [
+          "floating_point_1/m_axis_result_tdata",
+          "floating_point_3/s_axis_b_tdata",
+          "floating_point_4/s_axis_a_tdata",
+          "floating_point_4/s_axis_b_tdata"
+        ]
+      },
+      "floating_point_1_m_axis_result_tvalid": {
+        "ports": [
+          "floating_point_1/m_axis_result_tvalid",
+          "floating_point_3/s_axis_b_tvalid",
+          "floating_point_4/s_axis_a_tvalid",
+          "floating_point_4/s_axis_b_tvalid"
+        ]
+      },
+      "floating_point_2_m_axis_result_tdata": {
+        "ports": [
+          "floating_point_2/m_axis_result_tdata",
+          "floating_point_5/s_axis_a_tdata"
+        ]
+      },
+      "floating_point_2_m_axis_result_tvalid": {
+        "ports": [
+          "floating_point_2/m_axis_result_tvalid",
+          "floating_point_5/s_axis_a_tvalid",
+          "floating_point_5/s_axis_b_tvalid"
+        ]
+      },
+      "floating_point_3_m_axis_result_tdata": {
+        "ports": [
+          "floating_point_3/m_axis_result_tdata",
+          "floating_point_6/s_axis_a_tdata"
+        ]
+      },
+      "floating_point_3_m_axis_result_tvalid": {
+        "ports": [
+          "floating_point_3/m_axis_result_tvalid",
+          "floating_point_6/s_axis_a_tvalid",
+          "floating_point_6/s_axis_b_tvalid"
+        ]
+      },
+      "floating_point_4_m_axis_result_tdata": {
+        "ports": [
+          "floating_point_4/m_axis_result_tdata",
+          "floating_point_7/s_axis_a_tdata"
+        ]
+      },
+      "floating_point_4_m_axis_result_tvalid": {
+        "ports": [
+          "floating_point_4/m_axis_result_tvalid",
+          "floating_point_7/s_axis_a_tvalid",
+          "floating_point_7/s_axis_b_tvalid"
+        ]
+      },
+      "floating_point_5_m_axis_result_tdata": {
+        "ports": [
+          "floating_point_5/m_axis_result_tdata",
+          "floating_point_9/s_axis_a_tdata"
+        ]
+      },
+      "floating_point_5_m_axis_result_tvalid": {
+        "ports": [
+          "floating_point_5/m_axis_result_tvalid",
+          "floating_point_9/s_axis_a_tvalid"
+        ]
+      },
+      "floating_point_6_m_axis_result_tdata": {
+        "ports": [
+          "floating_point_6/m_axis_result_tdata",
+          "floating_point_9/s_axis_b_tdata"
+        ]
+      },
+      "floating_point_6_m_axis_result_tvalid": {
+        "ports": [
+          "floating_point_6/m_axis_result_tvalid",
+          "floating_point_9/s_axis_b_tvalid"
+        ]
+      },
+      "floating_point_7_m_axis_result_tdata": {
+        "ports": [
+          "floating_point_7/m_axis_result_tdata",
+          "floating_point_10/s_axis_b_tdata"
+        ]
+      },
+      "floating_point_7_m_axis_result_tvalid": {
+        "ports": [
+          "floating_point_7/m_axis_result_tvalid",
+          "floating_point_10/s_axis_b_tvalid"
+        ]
+      },
+      "floating_point_8_m_axis_result_tdata": {
+        "ports": [
+          "floating_point_8/m_axis_result_tdata",
+          "is_anomaly"
+        ]
+      },
+      "floating_point_8_m_axis_result_tvalid": {
+        "ports": [
+          "floating_point_8/m_axis_result_tvalid",
+          "anomaly"
+        ]
+      },
+      "floating_point_9_m_axis_result_tdata": {
+        "ports": [
+          "floating_point_9/m_axis_result_tdata",
+          "floating_point_10/s_axis_a_tdata"
+        ]
+      },
+      "floating_point_9_m_axis_result_tvalid": {
+        "ports": [
+          "floating_point_9/m_axis_result_tvalid",
+          "floating_point_10/s_axis_a_tvalid"
+        ]
+      },
+      "mu_QRS_1": {
+        "ports": [
+          "mu_QRS",
+          "floating_point_1/s_axis_b_tdata"
+        ]
+      },
+      "mu_RR_1": {
+        "ports": [
+          "mu_RR",
+          "floating_point_0/s_axis_b_tdata"
+        ]
+      },
+      "start_valid_1": {
+        "ports": [
+          "start_valid",
+          "floating_point_0/s_axis_a_tvalid",
+          "floating_point_0/s_axis_b_tvalid",
+          "floating_point_1/s_axis_a_tvalid",
+          "floating_point_1/s_axis_b_tvalid"
+        ]
+      },
+      "threshold_1": {
+        "ports": [
+          "threshold",
+          "floating_point_8/s_axis_b_tdata"
+        ]
+      },
+      "xlconstant_0_dout": {
+        "ports": [
+          "xlconstant_0/dout",
+          "floating_point_5/s_axis_b_tdata"
+        ]
+      },
+      "xlconstant_1_dout": {
+        "ports": [
+          "xlconstant_1/dout",
+          "floating_point_7/s_axis_b_tdata"
+        ]
+      },
+      "xlconstant_2_dout": {
+        "ports": [
+          "xlconstant_2/dout",
+          "floating_point_6/s_axis_b_tdata"
+        ]
+      },
+      "xlconstant_3_dout": {
+        "ports": [
+          "xlconstant_3/dout",
+          "axis_subset_converter_0/aresetn"
+        ]
+      }
+    }
+  }
+}

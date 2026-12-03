@@ -1,0 +1,75 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.717936",
+   "Default View_TopLeft":"2212,-610",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port port-id_start_valid -pg 1 -lvl 0 -x -1340 -y -390 -defaultsOSRD
+preplace port port-id_clk_in1_0 -pg 1 -lvl 0 -x -1340 -y -720 -defaultsOSRD
+preplace port port-id_anomaly -pg 1 -lvl 9 -x 3310 -y 230 -defaultsOSRD
+preplace portBus RR_in -pg 1 -lvl 0 -x -1340 -y -630 -defaultsOSRD
+preplace portBus mu_RR -pg 1 -lvl 0 -x -1340 -y -560 -defaultsOSRD
+preplace portBus QRS_in -pg 1 -lvl 0 -x -1340 -y -200 -defaultsOSRD
+preplace portBus mu_QRS -pg 1 -lvl 0 -x -1340 -y -140 -defaultsOSRD
+preplace portBus threshold -pg 1 -lvl 7 -x 2510 -y 550 -defaultsOSRD -bot
+preplace portBus is_anomaly -pg 1 -lvl 9 -x 3310 -y 90 -defaultsOSRD
+preplace portBus D2_debug -pg 1 -lvl 9 -x 3310 -y -310 -defaultsOSRD
+preplace inst floating_point_0 -pg 1 -lvl 2 -x -790 -y -460 -defaultsOSRD
+preplace inst floating_point_2 -pg 1 -lvl 3 -x -20 -y -600 -defaultsOSRD
+preplace inst floating_point_3 -pg 1 -lvl 3 -x -20 -y -220 -defaultsOSRD
+preplace inst floating_point_4 -pg 1 -lvl 3 -x -20 -y 160 -defaultsOSRD
+preplace inst floating_point_5 -pg 1 -lvl 5 -x 670 -y -630 -defaultsOSRD
+preplace inst floating_point_6 -pg 1 -lvl 5 -x 670 -y -280 -defaultsOSRD
+preplace inst floating_point_7 -pg 1 -lvl 5 -x 670 -y 90 -defaultsOSRD
+preplace inst floating_point_9 -pg 1 -lvl 6 -x 1990 -y -560 -defaultsOSRD
+preplace inst floating_point_10 -pg 1 -lvl 7 -x 2450 -y -230 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 4 -x 300 -y -500 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 4 -x 300 -y 230 -defaultsOSRD
+preplace inst xlconstant_2 -pg 1 -lvl 4 -x 300 -y -220 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 1 -x -1160 -y -740 -defaultsOSRD
+preplace inst floating_point_1 -pg 1 -lvl 2 -x -790 -y -130 -defaultsOSRD
+preplace inst floating_point_12 -pg 1 -lvl 2 -x -790 -y 130 -defaultsOSRD
+preplace inst axis_subset_converter_0 -pg 1 -lvl 8 -x 3060 -y -310 -defaultsOSRD
+preplace inst floating_point_8 -pg 1 -lvl 8 -x 3060 -y 110 -defaultsOSRD
+preplace inst xlconstant_3 -pg 1 -lvl 7 -x 2450 -y -430 -defaultsOSRD
+preplace netloc QRS_in_1 1 0 2 NJ -200 -1010
+preplace netloc RR_in_1 1 0 2 -1310 -500 N
+preplace netloc axis_subset_converter_0_m_axis_tdata 1 8 1 3290 -310n
+preplace netloc clk_in1_0_1 1 0 1 -1310 -730n
+preplace netloc clk_wiz_0_clk_out1 1 1 7 -1020 -250 -250 -340 N -340 440 -400 1780 -350 2230 -350 2790
+preplace netloc floating_point_0_m_axis_result_tdata 1 2 1 -240 -640n
+preplace netloc floating_point_0_m_axis_result_tvalid 1 2 1 -230 -620n
+preplace netloc floating_point_10_m_axis_result_tdata 1 7 1 2810 -330n
+preplace netloc floating_point_10_m_axis_result_tvalid 1 7 1 2820 -310n
+preplace netloc floating_point_1_m_axis_result_tdata 1 2 1 -240 -200n
+preplace netloc floating_point_1_m_axis_result_tvalid 1 2 1 -230 -180n
+preplace netloc floating_point_2_m_axis_result_tdata 1 3 2 190 -670 NJ
+preplace netloc floating_point_2_m_axis_result_tvalid 1 3 2 N -580 420J
+preplace netloc floating_point_3_m_axis_result_tdata 1 3 2 190 -320 NJ
+preplace netloc floating_point_3_m_axis_result_tvalid 1 3 2 190 -160 420J
+preplace netloc floating_point_4_m_axis_result_tdata 1 3 2 190 50 NJ
+preplace netloc floating_point_4_m_axis_result_tvalid 1 3 2 190J 170 450
+preplace netloc floating_point_5_m_axis_result_tdata 1 5 1 900J -630n
+preplace netloc floating_point_5_m_axis_result_tvalid 1 5 1 880J -610n
+preplace netloc floating_point_6_m_axis_result_tdata 1 5 1 880 -540n
+preplace netloc floating_point_6_m_axis_result_tvalid 1 5 1 890 -520n
+preplace netloc floating_point_7_m_axis_result_tdata 1 5 2 NJ 90 2200
+preplace netloc floating_point_7_m_axis_result_tvalid 1 5 2 N 110 2240J
+preplace netloc floating_point_8_m_axis_result_tdata 1 8 1 3290 90n
+preplace netloc floating_point_8_m_axis_result_tvalid 1 8 1 3290 130n
+preplace netloc floating_point_9_m_axis_result_tdata 1 6 1 2240 -560n
+preplace netloc floating_point_9_m_axis_result_tvalid 1 6 1 2200 -540n
+preplace netloc mu_QRS_1 1 0 2 NJ -140 -1060
+preplace netloc mu_RR_1 1 0 2 -1320 -440 N
+preplace netloc start_valid_1 1 0 2 NJ -390 -1000
+preplace netloc threshold_1 1 7 1 2830 130n
+preplace netloc xlconstant_0_dout 1 4 1 430 -610n
+preplace netloc xlconstant_1_dout 1 4 1 460 110n
+preplace netloc xlconstant_2_dout 1 4 1 430 -260n
+preplace netloc xlconstant_3_dout 1 7 1 2800 -430n
+levelinfo -pg 1 -1340 -1160 -790 -20 300 670 1990 2450 3060 3310
+pagesize -pg 1 -db -bbox -sgen -1490 -970 5030 710
+"
+}
+0
